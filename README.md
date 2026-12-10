@@ -89,3 +89,17 @@ Engineering intelligence. Building for the future.
 [Explore my repositories](https://github.com/OphireumTechnology?tab=repositories)
 
 </div>
+
+## 06 / Intelligence dashboard
+
+<img src="./assets/neural-network.svg" width="100%" alt="Animated neural network"/>
+
+<img src="https://raw.githubusercontent.com/OphireumTechnology/Ophireumtechnology/profile-intelligence/city.svg" width="100%" alt="city"/>
+
+<img src="https://raw.githubusercontent.com/OphireumTechnology/Ophireumtechnology/profile-intelligence/pacman.svg" width="100%" alt="pacman"/>
+
+<img src="https://raw.githubusercontent.com/OphireumTechnology/Ophireumtechnology/profile-intelligence/metrics.svg" width="100%" alt="metrics"/>
+
+<img src="https://raw.githubusercontent.com/OphireumTechnology/Ophireumtechnology/profile-intelligence/milestones.svg" width="100%" alt="milestones"/>
+
+[Daily intelligence workflow](https://github.com/OphireumTechnology/Ophireumtechnology/actions/workflows/profile-intelligence.yml)
