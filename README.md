@@ -62,6 +62,16 @@ I build intelligent software that connects AI research, practical engineering an
 
 </div>
 
+### Contribution matrix
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/OphireumTechnology/Ophireumtechnology/contribution-snake/snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/OphireumTechnology/Ophireumtechnology/contribution-snake/snake-light.svg"/>
+  <img width="100%" alt="Animated contribution snake" src="https://raw.githubusercontent.com/OphireumTechnology/Ophireumtechnology/contribution-snake/snake-dark.svg"/>
+</picture>
+
+[Animation workflow status](https://github.com/OphireumTechnology/Ophireumtechnology/actions/workflows/contribution-snake.yml)
+
 ## 05 / Engineering principles
 
 ```text
