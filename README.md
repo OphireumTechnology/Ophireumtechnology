@@ -14,9 +14,28 @@ AI Engineering • Software Architecture • Digital Transformation
 
 </div>
 
+## Featured project portfolio
+
+Ten public project repositories, grouped by industry. Status reflects observed workflow runs, not customer acceptance or current uptime. Related multimedia repositories may represent overlapping work.
+
+| Project | Industry | Evidence snapshot |
+|---|---|---|
+| [TaxGuard AI](https://github.com/OphireumTechnology/taxguard) | Tax technology | [CI failing](https://github.com/OphireumTechnology/taxguard/actions/runs/48441213516) · 2026-12-10 |
+| [Destria Tech / Multimedia](https://github.com/OphireumTechnology/Destria-Tech-Inc) | Digital platforms | [Deployment passed](https://github.com/OphireumTechnology/Destria-Tech-Inc/actions/runs/46783169220) · 2026-12-02 |
+| [Ophireum Multimedia Network](https://github.com/OphireumTechnology/OMPNETWORK) | Digital platforms | [CI passed; Pages failed](https://github.com/OphireumTechnology/OMPNETWORK/actions/runs/46764612845) · 2026-12-01 |
+| [Destria Group](https://github.com/OphireumTechnology/Destriagroup) | Corporate | [Deployment passed](https://github.com/OphireumTechnology/Destriagroup/actions/runs/41764242429) · 2026-11-04 |
+| [Dhenze Builders](https://github.com/OphireumTechnology/dhenzebuilders) | Construction | [Deployment passed](https://github.com/OphireumTechnology/dhenzebuilders/actions/runs/41223188426) · 2026-10-31 |
+| [JZI Studio](https://github.com/OphireumTechnology/jzistudio) | Construction | [Deployment passed](https://github.com/OphireumTechnology/jzistudio/actions/runs/42704273589) · 2026-11-09 |
+| [TOGOSERVE](https://github.com/OphireumTechnology/togoserve) | Commerce | [Container deployment workflow passed](https://github.com/OphireumTechnology/togoserve/actions/runs/42510269325) · 2026-11-08 |
+| [Phumulani](https://github.com/OphireumTechnology/phumulani) | Social impact | [CI passed; deployment skipped](https://github.com/OphireumTechnology/phumulani/actions/runs/45555553033) · 2026-11-25 |
+| [Glamway / Aurélia](https://github.com/OphireumTechnology/Glamway) | Beauty | [CI passed; prior Pages passed](https://github.com/OphireumTechnology/Glamway/actions/runs/45097113102) · 2026-11-23 |
+| [Celebration Sisters](https://github.com/OphireumTechnology/CelebrationSistersEventDecor) | Events | [Latest CI and Pages failed](https://github.com/OphireumTechnology/CelebrationSistersEventDecor/actions/runs/45096805352) · 2026-11-23 |
+
+[Project case studies and architecture notes](./docs/project-showcase.md) · [Client portfolio brochure](./site/brochure.html) · [Interactive explorer](https://ophireumtechnology.github.io/Ophireumtechnology/showcase.html) (Pages activation may be required)
+
 ## 01 / Engineering profile
 
-I build intelligent software that connects AI research, practical engineering and real-world business operations. With 18+ years in software engineering, my focus is on reliable, secure and maintainable systems.
+I build intelligent software that connects AI research, practical engineering and real-world business operations. My focus is on reliable, secure and maintainable systems.
 
 | Artificial intelligence | Software engineering |
 | :--- | :--- |
